@@ -1,3 +1,16 @@
-# user-defined
-all_models/*
-best_models/*
+__pycache__/
+*.pyc
+
+artifacts/history.db
+
+data/scripts/
+__pycache__/
+*.pyc
+artifacts/*.db
+models/*.pth*
+.env
+__pycache__/
+*.pyc
+artifacts/*.db
+models/*.pth*
+.env
